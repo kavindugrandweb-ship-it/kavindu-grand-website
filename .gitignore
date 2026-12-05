@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.env.local
+.vercel
+
+# Next.js
+.next
+next-env.d.ts
+out
